@@ -1,0 +1,42 @@
+body {
+    font-family: "TikTok Sans", sans-serif;
+    font-weight: 700;
+    background-color: #ffd4ec;
+}
+
+#main {
+    text-align: center;
+    margin: 0 auto;
+}
+
+#image {
+    height: 300px;
+    width: auto;
+}
+
+#text {
+    font-size: 48px;
+    line-height: 48px;
+    color: #ff0048;
+    margin: 0;
+}
+
+button {
+    display: none;
+    background-color: rgb(255, 112, 217);
+    border: 2px solid #ff2abf;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "TikTok Sans", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+#desc {
+    text-align: center;
+    margin: 0 auto;
+    width: 500px;
+    color:#ff0048;
+    display: none;
+}
