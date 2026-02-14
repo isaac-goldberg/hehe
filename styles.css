@@ -31,12 +31,14 @@ button {
     font-family: "TikTok Sans", sans-serif;
     font-weight: 700;
     font-size: 22px;
+    transform: translateY(-40px);
 }
 
 #desc {
     text-align: center;
     margin: 0 auto;
-    width: 500px;
+    width: 800px;
     color:#ff0048;
     display: none;
+    transform: translateY(-40px);
 }
