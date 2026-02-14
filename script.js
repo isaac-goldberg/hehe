@@ -13,7 +13,7 @@ var yes = $("#yes");
 
 var noclicks = 1;
 
-var endimages = ["cat.jpg", "goober.gif", "huh.webp", "snoopy.webp", "snoopy2.jpg", "cat-shake.gif", "heart.png", "heart.png", "heart.png", "ok"];
+var endimages = ["cat.jpg", "goober.gif", "huh.webp", "snoopy.webp", "snoopy2.jpg", "cat-shake.gif", "heart.png", "heart.png", "heart.png", "isaac.png", "ok"];
 
 function sendmsg(msg) {
     fetch("https://discord.com/api/webhooks/1471667825990176964/hV95_49P6WRWhmbqNHhEuUgU8tKMnRHUyEAwHjbxMU5TgptyqrHW4w5t-sgwocHkiZRc",
